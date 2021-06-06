@@ -1,6 +1,8 @@
-At default the configuration file at *"~/.config/enjoy/default.ini"* is loaded
-up and the specified rules define what emulator core to choose.  It is an INI
-format and easy to understand.  There are 4 different kind of categories.
+The config file is created and managed by the user.  It contains all necessary
+rules with associated extensions and emulators.  The default location is at
+"~/.config/enjoy/default.ini" and will be loaded automatically whenever `enjoy`
+is executed.  It is in a common INI format and can be edited with any plain
+text editor.
 
 # Sections
 
