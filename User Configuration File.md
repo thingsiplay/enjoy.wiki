@@ -2,7 +2,42 @@ At default the configuration file at *"~/.config/enjoy/default.ini"* is loaded
 up and the specified rules define what emulator core to choose.  It is an INI
 format and easy to understand.  There are 4 different kind of categories.
 
-# [options] - Main Options
+# Sections
+
+Here is a simple and short example file.  Each section and their unique
+functionalities will be described below.
+
+```ini
+[options]
+retroarch = /usr/bin/retroarch
+libretro_directory = /home/user/.config/retroarch/cores
+fullscreen = 1
+
+[cores]
+snes = snes9x
+mdwide = /home/user/.config/retroarch/cores/genesis_plus_gx_wide_libretro.so
+gb = sameboy_libretro.so
+gbc = sameboy
+
+[.smc .sfc]
+core = snes
+
+[.gb]
+core = gb
+
+[.nes]
+core = gb
+libretro = mesen_libretro.so
+
+[.n64 .z64]
+libretro = mupen64plus_next
+
+[/home/user/roms/psx/]
+core = psx
+libretro = mednafen_psx_hw_libretro.so
+```
+
+## [options] - Main Options
 
 ```ini
 [options]
@@ -22,7 +57,7 @@ config file can only be one game at `game = path` specified.  Flags like
 
 Some options are not available in the file, such as `--noconfig` or `--config`.
 
-# [cores] - Core Rules
+## [cores] - Core Rules
 
 ```ini
 [cores]
@@ -43,7 +78,7 @@ it from *"RetroArch"* itself.
 Core Rules can be used from commandline option as `--core snes` or are looked
 up from the Extension Rules and Directory Rules.
 
-# [.ext1 .ext2] - Extension Rules
+## [.ext1 .ext2] - Extension Rules
 
 ```ini
 [.smc .sfc]
@@ -70,7 +105,7 @@ It can have a rule for a core alias, which would be looked up in section
 be specified directly.  If both are present, then the `libretro` rule has
 higher priority.
 
-# [/path/to/directory] - Directory Rules
+## [/path/to/directory] - Directory Rules
 
 ```ini
 [/home/user/roms/psx/]
