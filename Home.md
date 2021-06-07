@@ -9,7 +9,7 @@ Luckily there is a commandline interface in the official `retroarch` program.
 to run games directly from your file manager or the terminal without specifying
 the emulator itself.  Currently this is only available on a Linux system.
 
-[Installation](Installation.md) tells you how to get and install **enjoy**. To
+[Installation](Installation) tells you how to get and install **enjoy**. To
 understand the configuration file format, visit
 [User Configuration File](User-Configuration-File).
 
